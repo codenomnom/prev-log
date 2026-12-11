@@ -15,7 +15,7 @@
     "cssnano": "^10.1.1",
     "rehype-external-links": "^3.0.0",
     "sass": "^1.109.0",
-    "sharp": "^0.35.5"
+    "sharp": "^0.35.6"
   },
   "allowScripts": {
     "@parcel/watcher@2.5.0": true,
